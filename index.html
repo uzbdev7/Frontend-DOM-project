@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="todo-card">
+        <header class="header">
+            <div class="logo-title">
+                <img src="https://cdn-icons-png.flaticon.com/512/2666/2666505.png" alt="icon" width="40">
+                <h1>My Todo List</h1>
+            </div>
+            <select id="theme-select">
+                <option value="sky">sky</option>
+                <option value="pink">pink</option>
+            </select>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="todo-input" placeholder="Add new...">
+            <button id="add-btn">+ Add</button>
+        </div>
+
+        <div class="filter-group">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="Uyga vazifani barajish.">
+            </div>
+            <select id="status-filter">
+                <option value="Active">Active</option>
+                <option value="Completed">Completed</option>
+                <option value="All">All</option>
+            </select>
+        </div>
+
+        <div class="todo-list-container">
+            <div id="todo-items">
+                <p class="empty-msg">Empty... add your first task</p>
+            </div>
+            <hr>
+            <p class="total-count">Total: <span id="total-val">0</span></p>
+        </div>
+
+        <div class="action-buttons">
+            <button id="set-completed-btn" class="btn-orange">Set All Completed</button>
+            <button id="clear-completed-btn" class="btn-light-orange">Clear All Completed</button>
+            <button id="clear-all-btn" class="btn-orange">Clear All</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
