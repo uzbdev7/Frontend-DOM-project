@@ -1,0 +1,20 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+ enum TodoStatus {
+  ACTIVE
+  COMPLETED
+}
+
+model Todo {
+  id        Int        @id @default(autoincrement())
+  title      String   
+  status    TodoStatus @default(ACTIVE)
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+}
